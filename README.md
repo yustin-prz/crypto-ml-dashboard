@@ -6,6 +6,31 @@ Interactive web application that teaches technical analysis of cryptocurrencies 
 
 ---
 
+## Screenshots
+
+### 📊 Live Market — Price chart with Bollinger Bands
+![Live Market](screenshots/live_market.png)
+
+### 📚 RSI Lesson — Overbought & Oversold zones
+![RSI](screenshots/rsi.png)
+
+### 📚 MACD Lesson — Signal crossovers and histogram
+![MACD](screenshots/macd.png)
+
+### 📚 Moving Averages — MA7, MA30, MA50
+![Moving Averages](screenshots/moving_averages.png)
+
+### 📚 Bollinger Bands — Volatility analysis
+![Bollinger](screenshots/bollinger.png)
+
+### 📚 Volume — Relative volume analysis
+![Volume](screenshots/volume.png)
+
+### 🎯 Strategy Simulator — RSI strategy vs HODL
+![Simulator](screenshots/simulator.png)
+
+---
+
 ## What It Does
 
 Most crypto apps either show raw data or make bold predictions. CryptoEdu takes a different approach: it uses real data and ML models to **teach** how technical indicators work — what they mean, how they're calculated, and how they've behaved historically.
@@ -37,7 +62,7 @@ Backtesting engine with 3 built-in strategies:
 Simulates a portfolio over a selected historical period and compares results against a HODL strategy. Includes an educational note explaining why past backtests don't guarantee future results.
 
 ### ❓ Quiz
-10 questions covering RSI, MACD, Bollinger Bands, Moving Averages and Volume. Each answer shows immediate feedback with a detailed explanation and the correct answer. Final score with personalized recommendations.
+10 questions covering RSI, MACD, Bollinger Bands, Moving Averages and Volume. Each answer shows immediate feedback with a detailed explanation. Final score with personalized recommendations.
 
 ---
 
@@ -90,6 +115,7 @@ crypto-ml-dashboard/
 │   ├── xgb_BTC.pkl      # XGBoost model per coin
 │   └── scaler_BTC.pkl   # StandardScaler per coin
 │
+├── screenshots/         # App screenshots for documentation
 ├── requirements.txt
 ├── .gitignore
 └── README.md
