@@ -5,16 +5,19 @@ Extrae datos históricos de criptomonedas desde CoinGecko API
 y los almacena en PostgreSQL para entrenamiento de modelos ML.
 """
 
+import os
 import requests
 import pandas as pd
 import time
 import logging
 from datetime import datetime, timezone
+from dotenv import load_dotenv
 from sqlalchemy import create_engine, text
 
+load_dotenv()
 logging.basicConfig(level=logging.INFO, format="%(asctime)s %(message)s")
 
-DB_CONN = "postgresql+psycopg2://postgres:admin123@localhost:5432/gold_analysis"
+DB_CONN = os.environ.get("DATABASE_URL", "postgresql+psycopg2://postgres:admin123@localhost:5432/gold_analysis")
 
 COINS = {
     "bitcoin":  "BTC",

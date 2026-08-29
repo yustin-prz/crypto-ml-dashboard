@@ -7,6 +7,7 @@ Aprende RSI, MACD, Bollinger y medias móviles con datos reales.
 Correr con: py -3.11 -m streamlit run app.py
 """
 
+import os
 import streamlit as st
 import pandas as pd
 import numpy as np
@@ -14,7 +15,10 @@ import pickle
 import plotly.graph_objects as go
 import plotly.express as px
 from pathlib import Path
+from dotenv import load_dotenv
 from sqlalchemy import create_engine, text
+
+load_dotenv()
 
 # ─── Configuración ────────────────────────────────────────────────────────────
 st.set_page_config(
@@ -24,7 +28,12 @@ st.set_page_config(
     initial_sidebar_state="expanded"
 )
 
-DB_CONN    = "postgresql+psycopg2://postgres:admin123@localhost:5432/gold_analysis"
+# En Streamlit Cloud, DATABASE_URL viene de st.secrets (Settings → Secrets).
+# En local (sin secrets.toml), cae a la variable de entorno o al Postgres local por defecto.
+try:
+    DB_CONN = st.secrets["DATABASE_URL"]
+except (FileNotFoundError, KeyError):
+    DB_CONN = os.environ.get("DATABASE_URL", "postgresql+psycopg2://postgres:admin123@localhost:5432/gold_analysis")
 MODELS_DIR = Path("models")
 
 COINS = {"Bitcoin (BTC)": "BTC", "Ethereum (ETH)": "ETH",

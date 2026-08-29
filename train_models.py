@@ -8,11 +8,13 @@ Entrena dos modelos por criptomoneda:
 Guarda los modelos entrenados en la carpeta models/
 """
 
+import os
 import pandas as pd
 import numpy as np
 import pickle
 import logging
 from pathlib import Path
+from dotenv import load_dotenv
 from sqlalchemy import create_engine, text
 from prophet import Prophet
 from xgboost import XGBClassifier
@@ -20,9 +22,10 @@ from sklearn.model_selection import train_test_split
 from sklearn.metrics import accuracy_score
 from sklearn.preprocessing import StandardScaler
 
+load_dotenv()
 logging.basicConfig(level=logging.INFO, format="%(asctime)s %(message)s")
 
-DB_CONN    = "postgresql+psycopg2://postgres:admin123@localhost:5432/gold_analysis"
+DB_CONN    = os.environ.get("DATABASE_URL", "postgresql+psycopg2://postgres:admin123@localhost:5432/gold_analysis")
 MODELS_DIR = Path("models")
 MODELS_DIR.mkdir(exist_ok=True)
 

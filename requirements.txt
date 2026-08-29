@@ -7,3 +7,5 @@ numpy==1.26.0
 sqlalchemy==2.0.49
 psycopg2-binary==2.9.12
 requests==2.31.0
+xgboost==2.0.3
+python-dotenv==1.0.1
