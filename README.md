@@ -1,5 +1,8 @@
 # CryptoEdu — Crypto Analysis & Learning Platform
 
+[![Lint and validate](https://github.com/yustin-prz/crypto-ml-dashboard/actions/workflows/ci.yml/badge.svg)](https://github.com/yustin-prz/crypto-ml-dashboard/actions/workflows/ci.yml)
+[![Live demo](https://img.shields.io/badge/demo-live-60a5fa)](https://crypto-ml-dashboard-hgkewdmkqni8dyuidsahmk.streamlit.app/)
+
 Interactive web application that teaches technical analysis of cryptocurrencies using real market data. Built with Python, Streamlit, Prophet, and XGBoost — the app combines machine learning with an educational approach to help beginners understand how to read and interpret price indicators.
 
 > ⚠️ **Disclaimer:** This app is for educational purposes only. It does not constitute financial advice. Investing in cryptocurrencies involves risk of total capital loss.

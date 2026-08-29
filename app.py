@@ -10,10 +10,7 @@ Correr con: py -3.11 -m streamlit run app.py
 import os
 import streamlit as st
 import pandas as pd
-import numpy as np
-import pickle
 import plotly.graph_objects as go
-import plotly.express as px
 from pathlib import Path
 from dotenv import load_dotenv
 from sqlalchemy import create_engine, text

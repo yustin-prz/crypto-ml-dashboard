@@ -10,7 +10,6 @@ Guarda los modelos entrenados en la carpeta models/
 
 import os
 import pandas as pd
-import numpy as np
 import pickle
 import logging
 from pathlib import Path

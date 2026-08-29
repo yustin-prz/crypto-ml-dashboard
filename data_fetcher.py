@@ -10,7 +10,6 @@ import requests
 import pandas as pd
 import time
 import logging
-from datetime import datetime, timezone
 from dotenv import load_dotenv
 from sqlalchemy import create_engine, text
 
